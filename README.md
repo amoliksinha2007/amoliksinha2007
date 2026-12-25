@@ -1,4 +1,4 @@
-![Amolik Sinha Engineering Banner](./banner.png)
+<img src="./banner.jpg" alt="Amolik Sinha Banner" width="100%">
 
 <h2 align="center">Hi, I'm Amolik!</h2>
 
