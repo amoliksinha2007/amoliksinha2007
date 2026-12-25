@@ -1,4 +1,34 @@
-## Hi there 👋
+![Amolik Sinha Engineering Banner](./banner.png)
+
+<h2 align="center">Hi, I'm Amolik!</h2>
+
+<p align="center">
+  <strong>Electrical & Computer Engineering @ Clemson University</strong>
+</p>
+
+<p align="center">
+  Embedded Systems • PCB Design • Robotic Manipulation
+</p>
+
+---
+
+## About Me
+
+I'm an Electrical and Computer Engineering double major at Clemson
+University with a passion for bridging the gap between software and
+hardware to bring physical systems to life.
+
+I'm particularly interested in developing electronics and intelligent
+systems that enable autonomous machines to perceive and interact
+with their environment.
+
+- 🔬 Researching Vision-Language-Action models and agentic AI for robotics
+- ⚙️ Developing experience in embedded systems and PCB design
+- 🤖 Building vision-guided robotic manipulation systems
+- 💻 Programming primarily in C and Python
+- 📍 Clemson, South Carolina
+
+---
 
 <!--
 **amoliksinha2007/amoliksinha2007** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
