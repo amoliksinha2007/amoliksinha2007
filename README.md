@@ -1,5 +1,14 @@
 <img src="./banner.jpg" alt="Amolik Sinha Banner" width="100%">
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/amolik-sinha-919ba3337/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:sinhaamolik@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+</p>
+
 <h2 align="center">Hi, I'm Amolik!</h2>
 
 <p align="center">
